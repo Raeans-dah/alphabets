@@ -1,0 +1,7 @@
+alpha=str(input("Enter a character. Example:-alphabet or number "))
+if alpha.isalpha():
+    print("It is an alphabet")
+elif alpha.isdigit():
+    print("It is a number")
+else:
+    print("It is not on the list")
